@@ -2,18 +2,6 @@
 
 ### Frontend-focused Web Developer from Montevideo, Uruguay
 
-I build web apps with **Next.js**, and I’m always ready to accept a challenge.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mait%C3%A9%20Mart%C3%ADnez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martinez-maite/)
-[![Email](https://img.shields.io/badge/Email-Say%20hi!-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:martinezf.maite@gmail.com)
-![Location](https://img.shields.io/badge/Montevideo-Uruguay-7B61FF?style=for-the-badge&logo=googlemaps&logoColor=white)
-
-</div>
-
----
-
-## A little about me
-
 I’m a web developer with a strong focus on **frontend development**, but I also enjoy contributing across the stack.
 
 I’ve worked on products for U.S. clients, internal tools, integrations, and complete user flows — from requirements and technical decisions to development, testing, deployment, and production support.
@@ -54,16 +42,19 @@ When I’m not coding, I’m probably:
 
 I’m always happy to meet people who enjoy building useful products, working as a team, and creating good frontend experiences.
 
-- [LinkedIn](https://www.linkedin.com/in/martinez-maite/)
-- [GitHub](https://github.com/mfmaite)
-- [Email](mailto:martinezf.maite@gmail.com)
+<div align="center">
 
----
+![https://www.linkedin.com/in/martinez-maite/](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
+![mailto:martinezf.maite@gmail.com](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+
+</div>
+
+
+
 
 <div align="center">
 
 <em>Made with code, trial and error, with my cat as the editor.</em>
 &nbsp;&nbsp;
 <img src="https://i.pinimg.com/originals/9f/6b/4c/9f6b4c592add51582bd8abf3aa1dad29.gif" alt="Cat typing on a keyboard" width="40" />
-
 </div>
