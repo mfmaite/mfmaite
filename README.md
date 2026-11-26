@@ -2,11 +2,11 @@
 
 ### Frontend-focused Web Developer from Montevideo, Uruguay
 
-I’m a web developer with a strong focus on **frontend development**, but I also enjoy contributing across the stack.
+I’m a web developer who mostly works on the frontend, but also enjoys to work on the back.
 
-I’ve worked on products for U.S. clients, internal tools, integrations, and complete user flows — from requirements and technical decisions to development, testing, deployment, and production support.
+I've worked on products for U.S. clients, internal tools, integrations, and complete user flows, from requirements and technical decisions to development, testing, deployment, and production support.
 
-Before becoming a developer, I worked as a software tester. I’m not looking for QA roles, but that experience still helps me a lot: I ask questions early, think about edge cases, care about clear user flows, and try to catch bugs before they become a problem.
+Before becoming a developer, I worked as a software tester. I'm not looking for QA roles, but that experience still helps me a lot: I ask questions early, think about edge cases, care about clear user flows, and try to catch bugs before they become a problem.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -21,26 +21,23 @@ Before becoming a developer, I worked as a software tester. I’m not looking fo
 
 ## How I like to work
 
-- Turning complex requirements into clear and easy-to-use interfaces
 - Working on features from the first idea to production
 - Talking directly with clients and working with different teams
 - Reviewing code and helping teammates when they need it
 - Thinking about responsive design, accessibility, edge cases, and clean code
-- Understanding both frontend and backend instead of seeing them as completely separate parts
+- Understanding how the frontend and backend work together, instead of seeing them as completely separate parts
 
 ## Outside of work
 
 When I’m not coding, I’m probably:
 
-- making something with clay and hoping it looks close to the original idea
-- moving furniture around or looking for a good vintage piece
-- trying to keep my plants alive
-- cooking enough food so I don’t have to cook again for a few days
-- trying to convince my cats that my keyboard is not a bed
+- learning how to paint (and probably failing)
+- cooking enough food so I don't have to cook again for a few days
+- taking a nap with my babies, Manteca and Mermelada 🐈
 
 ## Let’s connect
 
-I’m always happy to meet people who enjoy building useful products, working as a team, and creating good frontend experiences.
+I'm always happy to meet new people!
 
 <div align="center">
 
@@ -54,7 +51,7 @@ I’m always happy to meet people who enjoy building useful products, working as
 
 <div align="center">
 
-<em>Made with code, trial and error, with my cat as the editor.</em>
+<em>Made with code, trial and error, with my cats as the editor.</em>
 &nbsp;&nbsp;
 <img src="https://i.pinimg.com/originals/9f/6b/4c/9f6b4c592add51582bd8abf3aa1dad29.gif" alt="Cat typing on a keyboard" width="40" />
 </div>
